@@ -1,0 +1,7 @@
+{
+  "name": "Copy of FluentFlow AI Tutor",
+  "description": "An immersive English language tutor featuring real-time voice conversation, visual vocabulary learning, and intelligent text chat.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
